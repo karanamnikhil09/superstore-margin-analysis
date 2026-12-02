@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/
+output/superstore_clean.csv
+*.pbix.bak
+data/*.csv
+.DS_Store
